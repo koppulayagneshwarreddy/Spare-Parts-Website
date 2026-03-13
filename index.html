@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Auto Spare Parts Marketplace</title>
+
+<style>
+
+/* Basic Page Style */
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+/* Navbar */
+nav{
+background:#222;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+
+nav a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+}
+
+/* Hero Section */
+.hero{
+background:#333;
+color:white;
+text-align:center;
+padding:50px;
+}
+
+/* Parts Section */
+.parts{
+padding:40px;
+text-align:center;
+}
+
+.card-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:15px;
+width:200px;
+border-radius:5px;
+box-shadow:0 0 5px gray;
+}
+
+.card img{
+width:100%;
+}
+
+button{
+background:#007BFF;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+/* Shops Section */
+
+.shops{
+background:#eee;
+padding:40px;
+text-align:center;
+}
+
+.shop-card{
+background:white;
+padding:15px;
+margin:10px auto;
+width:300px;
+box-shadow:0 0 5px gray;
+}
+
+/* Contact Section */
+
+.contact{
+padding:40px;
+text-align:center;
+}
+
+input, textarea{
+width:300px;
+padding:10px;
+margin:10px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+<div><b>Auto Spare Parts</b></div>
+
+<div>
+<a href="#">Home</a>
+<a href="#parts">Parts</a>
+<a href="#shops">Shops</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<h1>Vehicle Spare Parts Marketplace</h1>
+<p>Connecting Spare Parts Sellers with Car Showrooms and Service Centers</p>
+</section>
+
+<!-- Parts Section -->
+<section id="parts" class="parts">
+
+<h2>Available Spare Parts</h2>
+
+<div class="card-container">
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Brake Pad</h3>
+<p>Price: ₹1200</p>
+<p>Seller: RK Auto Parts</p>
+<button onclick="alert('Contact RK Auto Parts: 9876543210')">Contact Seller</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Car Battery</h3>
+<p>Price: ₹4500</p>
+<p>Seller: Power Motors</p>
+<button onclick="alert('Contact Power Motors: 9876543211')">Contact Seller</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Oil Filter</h3>
+<p>Price: ₹350</p>
+<p>Seller: Speed Auto Shop</p>
+<button onclick="alert('Contact Speed Auto Shop: 9876543212')">Contact Seller</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Shops Section -->
+<section id="shops" class="shops">
+
+<h2>Spare Parts Shops</h2>
+
+<div class="shop-card">
+<h3>RK Auto Parts</h3>
+<p>Location: Hyderabad</p>
+<p>Phone: 9876543210</p>
+<p>Parts: Brake pads, Engine parts</p>
+</div>
+
+<div class="shop-card">
+<h3>Power Motors</h3>
+<p>Location: Vijayawada</p>
+<p>Phone: 9876543211</p>
+<p>Parts: Batteries, Electrical parts</p>
+</div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<form onsubmit="sendMessage(); return false;">
+
+<input type="text" placeholder="Your Name" required><br>
+
+<input type="email" placeholder="Your Email" required><br>
+
+<textarea placeholder="Message"></textarea><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Auto Spare Parts Marketplace</p>
+
+</footer>
+
+<script>
+
+function sendMessage(){
+
+alert("Message Sent Successfully!");
+
+}
+
+</script>
+
+</body>
+</html>
